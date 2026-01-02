@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3 uid="uid://0w38nmk85ic8"]
+
+[ext_resource type="Script" uid="uid://b6bbnxntciwnr" path="res://addons/global_input/examples/gd_example/World.gd" id="1_1doai"]
+[ext_resource type="Script" uid="uid://bfs6rtwfx4qdv" path="res://selector.gd" id="3_k5dyu"]
+[ext_resource type="VideoStream" uid="uid://k06asuuvsnyr" path="res://spr_choose_heads.ogv" id="3_mhtlv"]
+
+[node name="World" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_1doai")
+
+[node name="Selector" type="VideoStreamPlayer" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -52.0
+offset_right = 72.0
+grow_vertical = 0
+stream = ExtResource("3_mhtlv")
+autoplay = true
+loop = true
+script = ExtResource("3_k5dyu")

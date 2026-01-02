@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://p4r6i6w61bra"]
+
+[ext_resource type="Script" uid="uid://ck7ujtcbw6f2p" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://cysp3quknc7qw" path="res://receiver.gd" id="2_0xm2m"]
+[ext_resource type="Script" uid="uid://bob2xu0kk3otw" path="res://GlobalHotkey.cs" id="3_h2yge"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ig7tw")
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+
+[node name="Receiver" type="Node" parent="."]
+script = ExtResource("2_0xm2m")
+
+[node name="GlobalHotkey" type="Node" parent="."]
+script = ExtResource("3_h2yge")
